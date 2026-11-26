@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Lhossaine
+- 👋 Hi, I’m Lhossaine Soussani
 - 👀 I’m interested in AI data enginneing 
 - 🌱 I’m currently AI data engineering 
 - 📫 How to reach me : www.linkedin.com/in/lhossaine-s-574511295
